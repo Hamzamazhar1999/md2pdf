@@ -1,0 +1,18 @@
+# Vendored JS assets (re-fetch with: npm --prefix vendor install katex mermaid
+# and the curl for the draw.io viewer — see README) — large, not source.
+vendor/
+
+# Generated output
+*.pdf
+*.png
+*.html
+*.tmp.html
+!docs/**
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store

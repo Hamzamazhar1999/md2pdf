@@ -1,0 +1,8 @@
+# Python dependencies for md2pdf.
+# Install:  pip install -r requirements.txt && playwright install chromium
+markdown-it-py>=3.0
+mdit-py-plugins>=0.4
+pygments>=2.17
+playwright>=1.40
+pymupdf>=1.24
+linkify-it-py>=2.0
